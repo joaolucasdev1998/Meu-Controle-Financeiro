@@ -1,5 +1,5 @@
 
-/* Configuração geral */
+
 * {
     margin: 0;
     padding: 0;
@@ -12,7 +12,7 @@ body {
     font-family: Arial, sans-serif;
 }
 
-/* Cabeçalho */
+
 header {
     background-color: #1e1e1e;
     padding: 25px;
@@ -23,7 +23,7 @@ header h1 {
     margin-bottom: 20px;
 }
 
-/* Navegação */
+
 nav {
     display: flex;
     justify-content: center;
@@ -40,7 +40,7 @@ nav a:hover {
     color: #00c896;
 }
 
-/* Resumo financeiro */
+
 .container {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -48,7 +48,7 @@ nav a:hover {
     padding: 30px;
 }
 
-/* Cards */
+
 .card {
     background-color: #1e1e1e;
     padding: 25px;
@@ -67,7 +67,7 @@ nav a:hover {
     font-weight: bold;
 }
 
-/* Cadastro */
+
 .cadastro {
     background-color: #1e1e1e;
     margin: 0 30px 30px;
@@ -79,7 +79,7 @@ nav a:hover {
     margin-bottom: 15px;
 }
 
-/* Lista de produtos */
+
 .produtos {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -159,4 +159,40 @@ p{
     background-color:#1e1e1e;
     background-color: white;
     border-radius: 5px;
+}
+
+
+@media (max-width: 600px) {
+
+    
+    .container {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    
+    .produtos {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    
+    .cadastro {
+        margin: 0 20px 20px;
+        padding: 20px;
+    }
+
+    
+    #produto,
+    #custo,
+    #venda,
+    #formulario button {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    
+    header h1 {
+        font-size: 26px;
+    }
 }
